@@ -1,41 +1,30 @@
-#include<stdio.h>
-int main()
-{
-	int marks;
-	printf("enter your marks:");
-	scanf("%d",&marks);
-	if(marks>=90){
-		printf("\nexcellent marks");
-	}
-	else if(marks>=80){
-		printf("\nbetter marks");
-	}
-	else if(marks>=70){
-		printf("\ngood marks");
-	}
-	else{
-		printf("\nfail");
-	}
-	switch(marks){
-		case 1:
-			{
-				printf("\ngrade A");
-				break;
-			}
-			case 2:
-				{
-					printf("\ngrade B");
-					break;
-					
-				}
-				case 3:
-					{
-						printf("\ngrade C");
-						break;
-					}
-					default:{
-						printf("\ngrade D");
-						break;
-					}
-	}
+#include <stdio.h>
+
+int main() {
+    int marks;
+
+    printf("Enter your marks (0-100): ");
+    scanf("%d", &marks);
+
+    if (marks >= 90 && marks <= 100) {
+        printf("Grade: A");
+    }
+    else if (marks >= 80 && marks < 90) {
+        printf("Grade: B");
+    }
+    else if (marks >= 70 && marks < 80) {
+        printf("Grade: C");
+    }
+    else if (marks >= 60 && marks < 70) {
+        printf("Grade: D");
+    }
+    else if (marks >= 0 && marks < 60) {
+        printf("Grade: F");
+    }
+    else {
+        printf("Invalid Marks!");
+    }
+
+    return 0;
 }
+
